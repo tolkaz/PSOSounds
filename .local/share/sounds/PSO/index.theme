@@ -1,7 +1,0 @@
-[Sound Theme]
-Name=PSO
-Inherits=freedesktop
-Directories=stereo
-
-[stereo]
-OutputProfile=stereo
